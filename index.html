@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Record Shelf</title>
+  <meta name="description" content="Our vinyl collection.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23171310'/><circle cx='50' cy='50' r='16' fill='%23c8553d'/><circle cx='50' cy='50' r='3' fill='%23f4ede1'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <p class="eyebrow">Est. at home &middot; Played often</p>
+      <h1>The Record Shelf</h1>
+      <dl class="stats" id="stats" aria-live="polite"></dl>
+    </div>
+  </header>
+
+  <main>
+    <section class="controls" aria-label="Search and filter">
+      <label class="search">
+        <span class="visually-hidden">Search records</span>
+        <input id="search" type="search" placeholder="Search artist, album, label, notes&hellip;" autocomplete="off">
+      </label>
+      <label class="sort">
+        <span>Sort</span>
+        <select id="sort">
+          <option value="artist">Artist A&ndash;Z</option>
+          <option value="title">Album A&ndash;Z</option>
+          <option value="year-asc">Year, oldest first</option>
+          <option value="year-desc">Year, newest first</option>
+          <option value="added">Recently added</option>
+        </select>
+      </label>
+      <div class="genres" id="genres" role="group" aria-label="Filter by genre"></div>
+    </section>
+
+    <p class="result-count" id="result-count"></p>
+    <ul class="crate" id="crate"></ul>
+    <p class="empty" id="empty" hidden>No records match. Try a different search.</p>
+  </main>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <form method="dialog" class="detail-close"><button aria-label="Close">&times;</button></form>
+    <div class="detail-body" id="detail-body"></div>
+  </dialog>
+
+  <footer>
+    <p>To add a record, edit <code>records.json</code> in the GitHub repo.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
