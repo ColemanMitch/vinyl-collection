@@ -233,5 +233,140 @@
     "label": "Sire",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/8a/83/238a8346-7a18-a507-ccb7-a86cbaee9d7c/mzi.orgozngz.jpg/600x600bb.jpg",
     "added": "2026-12-20"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "Speak Now (Taylor's Version)",
+    "year": 2023,
+    "genre": "Pop",
+    "label": "Republic",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3b/02/ea/3b02ea2d-2586-59d7-d2b8-e9b6af6b52b3/23UMGIM63932.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "Red (Taylor's Version)",
+    "year": 2021,
+    "genre": "Pop",
+    "label": "Republic",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e1/b1/04/e1b10422-f39c-a8c7-195b-ebdb8c05489c/21UM1IM25046.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "1989 (Taylor's Version)",
+    "year": 2023,
+    "genre": "Pop",
+    "label": "Republic",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/a6/80/11a680e6-2e48-08fa-5e87-3f18e838d31f/23UM1IM11868.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "Lover",
+    "year": 2019,
+    "genre": "Pop",
+    "label": "Republic",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/3d/ab/493dab54-f920-9043-6181-80993b8116c9/19UMGIM53909.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "folklore",
+    "year": 2020,
+    "genre": "Pop",
+    "label": "Republic",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ca/f3/67/caf367a5-2cf6-6b2e-a891-97dc57b19f08/20UMGIM64216.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "evermore",
+    "year": 2020,
+    "genre": "Pop",
+    "label": "Republic",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bd/dd/54/bddd543b-4e0f-007b-1398-5fef90b963c3/20UM1IM14847.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "Midnights",
+    "year": 2022,
+    "genre": "Pop",
+    "label": "Republic",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/59/4b/8b594b75-5a1a-9a39-e003-b227d09d5b37/22UM1IM07364.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "The Tortured Poets Department",
+    "year": 2024,
+    "genre": "Pop",
+    "label": "Republic",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/45/fd/a845fd82-d5c1-bffe-806a-ed0700b1c589/24UMGIM29563.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "The Life of a Showgirl",
+    "year": 2025,
+    "genre": "Pop",
+    "label": "Republic",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/8f/a9/588fa9a2-7cc5-f02c-9ce6-c986e0dc1c15/25UM1IM19577.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Viagra Boys",
+    "title": "viagr aboys",
+    "year": 2025,
+    "genre": "Rock",
+    "label": "Shrimptech Enterprises",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/40/ce/e340cee4-722d-ceaf-ac0b-c43dc7a26841/8721253438830.png/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Vampire Weekend",
+    "title": "Vampire Weekend",
+    "year": 2008,
+    "genre": "Indie",
+    "label": "XL",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ba/01/17/ba01176d-e46f-aac5-e1be-4256c26c173e/634904831868.png/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Vampire Weekend",
+    "title": "Contra",
+    "year": 2010,
+    "genre": "Indie",
+    "label": "XL",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8d/b6/2b/8db62b7a-c9a3-ff47-f494-c729fa8af98e/634904942960.png/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Vampire Weekend",
+    "title": "Only God Was Above Us",
+    "year": 2024,
+    "genre": "Indie",
+    "label": "Columbia",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/9f/ed/f99fed7a-3b13-3531-3db6-fac34e1d1c7c/196871790307.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Wet Leg",
+    "title": "Wet Leg",
+    "year": 2022,
+    "genre": "Indie",
+    "label": "Domino",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/e9/53/2ce95363-f652-e1aa-de07-d52df30314fa/887828049660.png/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Whitney",
+    "title": "Forever Turned Around",
+    "year": 2019,
+    "genre": "Indie",
+    "label": "Secretly Canadian",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/65/6d/ab/656daba6-7ca1-c717-dbf6-0f71b7e8f993/dj.kwnexlgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
   }
 ]
