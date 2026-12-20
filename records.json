@@ -1,68 +1,58 @@
 [
   {
+    "artist": "LCD Soundsystem",
+    "title": "Sound of Silver",
+    "year": 2007,
+    "genre": "Electronic",
+    "label": "DFA",
+    "added": "2026-12-20"
+  },
+  {
     "artist": "Fleetwood Mac",
     "title": "Rumours",
     "year": 1977,
     "genre": "Rock",
     "label": "Warner Bros.",
-    "format": "LP",
-    "condition": "VG+",
-    "notes": "Sample record. Replace with your own.",
     "added": "2026-12-20"
   },
   {
-    "artist": "Miles Davis",
-    "title": "Kind of Blue",
-    "year": 1959,
-    "genre": "Jazz",
-    "label": "Columbia",
-    "format": "LP",
-    "condition": "NM",
-    "notes": "Sample record.",
-    "added": "2026-12-20"
-  },
-  {
-    "artist": "Stevie Wonder",
-    "title": "Songs in the Key of Life",
-    "year": 1976,
-    "genre": "Soul",
-    "label": "Tamla",
-    "format": "2xLP + 7\"",
-    "condition": "VG",
-    "notes": "Sample record.",
-    "added": "2026-12-20"
-  },
-  {
-    "artist": "Daft Punk",
-    "title": "Discovery",
-    "year": 2001,
+    "artist": "Disclosure",
+    "title": "Energy",
+    "year": 2020,
     "genre": "Electronic",
-    "label": "Virgin",
-    "format": "2xLP",
-    "condition": "NM",
-    "notes": "Sample record.",
+    "label": "Island",
     "added": "2026-12-20"
   },
   {
-    "artist": "Joni Mitchell",
-    "title": "Blue",
-    "year": 1971,
+    "artist": "Haim",
+    "title": "Days Are Gone",
+    "year": 2013,
+    "genre": "Indie",
+    "label": "Columbia",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Foster the People",
+    "title": "Torches",
+    "year": 2011,
+    "genre": "Indie",
+    "label": "Columbia",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Fleet Foxes",
+    "title": "Shore",
+    "year": 2020,
     "genre": "Folk",
-    "label": "Reprise",
-    "format": "LP",
-    "condition": "VG+",
-    "notes": "Sample record.",
+    "label": "Anti-",
     "added": "2026-12-20"
   },
   {
-    "artist": "Kendrick Lamar",
-    "title": "To Pimp a Butterfly",
-    "year": 2015,
-    "genre": "Hip-Hop",
-    "label": "Top Dawg",
-    "format": "2xLP",
-    "condition": "M",
-    "notes": "Sample record.",
+    "artist": "Fleet Foxes",
+    "title": "Crack-Up",
+    "year": 2017,
+    "genre": "Folk",
+    "label": "Nonesuch",
     "added": "2026-12-20"
   }
 ]
