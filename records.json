@@ -595,5 +595,24 @@
     "label": "TDE / Aftermath / Interscope",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0d/ae/61/0dae6140-d4af-d0df-eae0-3c92eb392a33/15UMGIM11922.rgb.jpg/600x600bb.jpg",
     "added": "2026-12-20"
+  },
+  {
+    "artist": "Original Broadway Cast of Hamilton",
+    "title": "Hamilton (Original Broadway Cast Recording)",
+    "year": 2015,
+    "genre": "Soundtrack",
+    "label": "Atlantic",
+    "notes": "Music and lyrics by Lin-Manuel Miranda.",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/38/a0/07/38a007fe-dc73-56af-082c-5668aab3e466/075679909183.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Coldplay",
+    "title": "Parachutes",
+    "year": 2000,
+    "genre": "Rock",
+    "label": "Parlophone",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/93/8c/f5938c49-964c-31d1-4b33-78b634f71fb7/190295978075.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
   }
 ]
