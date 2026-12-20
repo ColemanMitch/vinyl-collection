@@ -459,5 +459,41 @@
     "label": "Dead Oceans",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/4c/6e/204c6ef3-8e95-4cee-2256-202ca62aebed/60220.jpg/600x600bb.jpg",
     "added": "2026-12-20"
+  },
+  {
+    "artist": "Bo Burnham",
+    "title": "Inside",
+    "year": 2021,
+    "genre": "Comedy",
+    "label": "Imperial",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1d/d7/f4/1dd7f45e-e64c-e928-7253-2ebcd7f23794/192641757730_Cover.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Cage the Elephant",
+    "title": "Melophobia",
+    "year": 2013,
+    "genre": "Rock",
+    "label": "RCA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/d2/e2/02d2e290-82c9-bcf4-73fa-4cd06f65f4b9/886444143073.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Lana Del Rey",
+    "title": "Norman Fucking Rockwell!",
+    "year": 2019,
+    "genre": "Pop",
+    "label": "Polydor / Interscope",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c6/5f/b9/c65fb9eb-da2f-89a9-b640-2fff1fc3a660/19UMGIM61350.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Disclosure",
+    "title": "Settle",
+    "year": 2013,
+    "genre": "Electronic",
+    "label": "Island",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c3/eb/3e/c3eb3efb-bc90-d5ac-c7c3-a047b08af582/13UMGIM46983.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
   }
 ]
