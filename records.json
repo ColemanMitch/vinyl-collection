@@ -5,6 +5,7 @@
     "year": 2007,
     "genre": "Electronic",
     "label": "DFA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/fe/a5/fbfea51a-0130-d557-c1f4-9e5e98b7bab8/094638511359.jpg/600x600bb.jpg",
     "added": "2026-12-20"
   },
   {
@@ -13,6 +14,7 @@
     "year": 1977,
     "genre": "Rock",
     "label": "Warner Bros.",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/13/ba/4d13bac3-d3d5-7581-2c74-034219eadf2b/081227970949.jpg/600x600bb.jpg",
     "added": "2026-12-20"
   },
   {
@@ -21,6 +23,7 @@
     "year": 2020,
     "genre": "Electronic",
     "label": "Island",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7e/22/bf/7e22bfa9-efe3-341b-ba0c-0ab74a717eed/20UMGIM07407.rgb.jpg/600x600bb.jpg",
     "added": "2026-12-20"
   },
   {
@@ -29,6 +32,7 @@
     "year": 2013,
     "genre": "Indie",
     "label": "Columbia",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f1/0c/21/f10c2105-fed1-b727-fb61-b0c96cc73eea/886444152648.jpg/600x600bb.jpg",
     "added": "2026-12-20"
   },
   {
@@ -37,6 +41,7 @@
     "year": 2011,
     "genre": "Indie",
     "label": "Columbia",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/07/5b/ba075b3c-f0c4-b519-59f3-7ae74d43246b/dj.lajxsvkg.jpg/600x600bb.jpg",
     "added": "2026-12-20"
   },
   {
@@ -45,6 +50,7 @@
     "year": 2020,
     "genre": "Folk",
     "label": "Anti-",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/29/1a/72/291a72d8-d951-2de7-eec4-1492f718c4e7/0045778844463.png/600x600bb.jpg",
     "added": "2026-12-20"
   },
   {
@@ -53,6 +59,7 @@
     "year": 2017,
     "genre": "Folk",
     "label": "Nonesuch",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/26/3f/b1263f9b-eb71-9783-982e-0f12b53b675f/70035.jpg/600x600bb.jpg",
     "added": "2026-12-20"
   },
   {
@@ -61,6 +68,7 @@
     "year": 2008,
     "genre": "Folk",
     "label": "Sub Pop",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b5/13/5d/b5135d6b-97e1-19cb-4234-5f711b77972e/098787077766.png/600x600bb.jpg",
     "added": "2026-12-20"
   },
   {
@@ -69,6 +77,7 @@
     "year": 2024,
     "genre": "Indie",
     "label": "Sub Pop",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/b9/94/e5b994a7-fc83-0c5e-89db-ba03e1681a92/098787166668.png/600x600bb.jpg",
     "added": "2026-12-20"
   },
   {
@@ -77,6 +86,7 @@
     "year": 2017,
     "genre": "Pop",
     "label": "Republic",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/11/b1/5811b172-e180-25a6-69e6-4385fbbfb5dc/17UM1IM02207.rgb.jpg/600x600bb.jpg",
     "added": "2026-12-20"
   },
   {
@@ -86,6 +96,7 @@
     "genre": "Rock",
     "label": "ATO",
     "notes": "Live album.",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/18/32/c4/1832c412-6313-e640-436d-d941b25b45b2/dj.sbhppkdp.jpg/600x600bb.jpg",
     "added": "2026-12-20"
   }
 ]

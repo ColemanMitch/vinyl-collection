@@ -34,12 +34,15 @@ function sleeveHTML(r) {
   const h = hash(`${r.artist}|${r.title}`);
   const [bg, fg] = PALETTES[h % PALETTES.length];
   const label = PALETTES[(h >>> 8) % PALETTES.length][0];
-  const inner = r.cover
-    ? `<img src="${esc(r.cover)}" alt="Cover of ${esc(r.title)}" loading="lazy">`
-    : `<div class="art p${(h >>> 4) % 5}" style="--bg:${bg};--fg:${fg}">
+  // The drawn sleeve always renders; a cover image sits on top and removes itself if it fails to load.
+  const art = `<div class="art p${(h >>> 4) % 5}" style="--bg:${bg};--fg:${fg}">
          <span class="art-title">${esc(r.title)}</span>
          <span class="art-artist">${esc(r.artist)}</span>
        </div>`;
+  const img = r.cover
+    ? `<img src="${esc(r.cover)}" alt="Cover of ${esc(r.title)}" loading="lazy" onerror="this.remove()">`
+    : "";
+  const inner = art + img;
   return `<div class="sleeve-wrap" style="--label:${label}">
             <div class="disc"></div>
             <div class="sleeve">${inner}</div>

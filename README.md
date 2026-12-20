@@ -31,7 +31,7 @@ Template (only `artist` and `title` are required):
 | --- | --- |
 | `genre` | Makes a filter button at the top of the page. Keep spelling the same across records. |
 | `added` | Date as `YYYY-MM-DD`. Used by the "Recently added" sort. |
-| `cover` | Optional. Path to an image you upload to the `covers/` folder, or a full image URL. Without it, the site draws a sleeve for you. |
+| `cover` | Optional. A full image URL (current covers come from Apple Music), or a path to an image you upload to the `covers/` folder. Without it, or if the image fails to load, the site draws a sleeve for you. |
 | `discogs` | Optional. Link shown in the record's detail view. |
 
 Condition grades: `M` (mint), `NM` (near mint), `VG+`, `VG`, `G+`, `G`, `F`, `P`.
