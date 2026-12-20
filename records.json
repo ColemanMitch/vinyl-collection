@@ -495,5 +495,69 @@
     "label": "Island",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c3/eb/3e/c3eb3efb-bc90-d5ac-c7c3-a047b08af582/13UMGIM46983.rgb.jpg/600x600bb.jpg",
     "added": "2026-12-20"
+  },
+  {
+    "artist": "Fontaines D.C.",
+    "title": "Dopamine Chamber",
+    "year": 2026,
+    "genre": "Rock",
+    "label": "XL",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/10/8c/24108c9c-845b-40f3-6175-9effb95e1d5c/191404167373.png/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Childish Gambino",
+    "title": "Because the Internet",
+    "year": 2013,
+    "genre": "Hip-Hop",
+    "label": "Glassnote",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/2d/68/402d682f-9eb4-664d-be54-dcd7fc511e88/0044003173460_Cover.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Geese",
+    "title": "Getting Killed",
+    "year": 2025,
+    "genre": "Rock",
+    "label": "Partisan",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/b8/f1/0bb8f1d7-1df0-20c0-9539-51d08058eeb1/5400863191436_Cover.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Haim",
+    "title": "Something to Tell You",
+    "year": 2017,
+    "genre": "Indie",
+    "label": "Columbia",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/79/6b/8b/796b8b83-c619-ab50-69c0-f1f1184f2d4d/886446507187.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Tame Impala",
+    "title": "Lonerism",
+    "year": 2012,
+    "genre": "Indie",
+    "label": "Modular",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b7/40/9b/b7409bc6-24fa-b956-5613-4be8dc62be06/12UMGIM64219.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Tame Impala",
+    "title": "Currents",
+    "year": 2015,
+    "genre": "Indie",
+    "label": "Modular / Interscope",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a8/2e/b4/a82eb490-f30a-a321-461a-0383c88fec95/15UMGIM23316.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Elton John",
+    "title": "Diamonds",
+    "year": 2017,
+    "genre": "Rock",
+    "label": "Virgin EMI",
+    "notes": "Greatest hits compilation.",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/89/fe/2d/89fe2d04-f3d7-e1f9-eb1f-23fb08756e84/17UM1IM23523.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
   }
 ]
