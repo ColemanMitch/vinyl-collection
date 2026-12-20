@@ -623,5 +623,23 @@
     "label": "Wolf Tone",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fd/46/47/fd464715-c290-3060-8346-346746c411ee/00602537776962.rgb.jpg/600x600bb.jpg",
     "added": "2026-12-20"
+  },
+  {
+    "artist": "Vince Guaraldi Trio",
+    "title": "A Charlie Brown Christmas",
+    "year": 1965,
+    "genre": "Holiday",
+    "label": "Fantasy",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/b9/ca/2ab9cab0-26c7-569a-94de-b18b2508ab81/26CRGIM54621.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "The Strokes",
+    "title": "The New Abnormal",
+    "year": 2020,
+    "genre": "Rock",
+    "label": "Cult / RCA",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/a6/ff/62a6ff2a-95c9-5302-31f4-2dcca9e40323/886448281085.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
   }
 ]
