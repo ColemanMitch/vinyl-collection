@@ -98,5 +98,140 @@
     "notes": "Live album.",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/18/32/c4/1832c412-6313-e640-436d-d941b25b45b2/dj.sbhppkdp.jpg/600x600bb.jpg",
     "added": "2026-12-20"
+  },
+  {
+    "artist": "Red Hot Chili Peppers",
+    "title": "Californication",
+    "year": 1999,
+    "genre": "Rock",
+    "label": "Warner Bros.",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/86/1d/4c861dab-5428-f3b7-8068-82bb69db5e89/093624932130.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Anderson .Paak",
+    "title": "Malibu",
+    "year": 2016,
+    "genre": "R&B",
+    "label": "OBE / Empire",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/1b/b7/b1/1bb7b1a0-4ff7-5623-4992-3ef443cd6880/888915169681_cover.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Kacey Musgraves",
+    "title": "Golden Hour",
+    "year": 2018,
+    "genre": "Country",
+    "label": "MCA Nashville",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/61/45/e8/6145e88a-6a79-fab1-ad8f-5ffdcbf44a28/18UMGIM03879.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Lorde",
+    "title": "Solar Power",
+    "year": 2021,
+    "genre": "Pop",
+    "label": "Republic",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/46/9d/e2/469de216-6c4f-eb7f-7240-396f167bfe07/21UMGIM51680.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "John Mayer",
+    "title": "Continuum",
+    "year": 2006,
+    "genre": "Rock",
+    "label": "Aware / Columbia",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/a0/f4/7aa0f487-f983-390e-73ef-005115eea1e0/dj.oqpplyfm.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Mumford & Sons",
+    "title": "Babel",
+    "year": 2012,
+    "genre": "Folk",
+    "label": "Glassnote",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/bf/e3/95bfe37f-0b57-0ae1-0f26-407a47881cd1/0602537110490_Cover.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Mt. Joy",
+    "title": "Mt. Joy",
+    "year": 2018,
+    "genre": "Indie",
+    "label": "Dualtone",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/c7/82/bfc782d3-349f-8dcb-ed50-4f65ba5b2e59/18562.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Mt. Joy",
+    "title": "Rearrange Us",
+    "year": 2020,
+    "genre": "Indie",
+    "label": "Dualtone",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/32/b1/3f32b1aa-f898-1244-1fbf-9629f0b18999/18593.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "The Lumineers",
+    "title": "The Lumineers",
+    "year": 2012,
+    "genre": "Folk",
+    "label": "Dualtone",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/5b/95/ee5b95dc-4086-4e71-98c9-07f9dde84375/18513.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Maggie Rogers",
+    "title": "Heard It in a Past Life",
+    "year": 2019,
+    "genre": "Pop",
+    "label": "Capitol",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/70/a6/f170a6b2-db46-be82-70b4-fcc5b5065929/18UMGIM49598.rgb.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Harry Styles",
+    "title": "Fine Line",
+    "year": 2019,
+    "genre": "Pop",
+    "label": "Columbia",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2b/c4/c9/2bc4c9d4-3bc6-ab13-3f71-df0b89b173de/886448022213.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Harry Styles",
+    "title": "Harry Styles",
+    "year": 2017,
+    "genre": "Pop",
+    "label": "Columbia",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/5e/aa/3d5eaaa3-9a86-c264-5cd5-7fac83f99a59/886446451978.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Harry Styles",
+    "title": "Harry's House",
+    "year": 2022,
+    "genre": "Pop",
+    "label": "Columbia",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/19/fb/2a19fb85-2f70-9e44-f2a9-82abe679b88e/886449990061.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Harry Styles",
+    "title": "Kiss All the Time. Disco, Occasionally.",
+    "year": 2026,
+    "genre": "Pop",
+    "label": "Columbia",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/41/6a/07416a78-38b9-2d47-7ce8-8a52a44c510f/196874010112.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Talking Heads",
+    "title": "Speaking in Tongues",
+    "year": 1983,
+    "genre": "Rock",
+    "label": "Sire",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/8a/83/238a8346-7a18-a507-ccb7-a86cbaee9d7c/mzi.orgozngz.jpg/600x600bb.jpg",
+    "added": "2026-12-20"
   }
 ]
