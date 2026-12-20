@@ -54,5 +54,38 @@
     "genre": "Folk",
     "label": "Nonesuch",
     "added": "2026-12-20"
+  },
+  {
+    "artist": "Fleet Foxes",
+    "title": "Fleet Foxes",
+    "year": 2008,
+    "genre": "Folk",
+    "label": "Sub Pop",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Father John Misty",
+    "title": "Mahashmashana",
+    "year": 2024,
+    "genre": "Indie",
+    "label": "Sub Pop",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "Lorde",
+    "title": "Melodrama",
+    "year": 2017,
+    "genre": "Pop",
+    "label": "Republic",
+    "added": "2026-12-20"
+  },
+  {
+    "artist": "My Morning Jacket",
+    "title": "Okonokos",
+    "year": 2006,
+    "genre": "Rock",
+    "label": "ATO",
+    "notes": "Live album.",
+    "added": "2026-12-20"
   }
 ]
