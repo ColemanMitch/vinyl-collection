@@ -2,7 +2,17 @@
 
 A catalog of our vinyl collection. Static site, hosted on GitHub Pages. No build step.
 
-## Add a record
+## Add a record from your phone
+
+1. Open the [Add a record form](https://github.com/ColemanMitch/vinyl-collection/issues/new?template=add-record.yml) in your browser. Add it to your home screen for next time.
+2. Type the artist and album, then submit.
+3. The "Add record" Action finds the cover, year and genre on Apple Music, updates `records.json`, and replies on the entry.
+
+If there is no clear match, the Action asks you to choose. To correct a record, edit its entry. For a reissue, Apple Music can give the reissue year, so type the original year in the form.
+
+Only approved accounts can add records. The list is in `.github/workflows/add-record.yml`.
+
+## Add a record by hand
 
 1. Open `records.json` on github.com and click the pencil icon (Edit).
 2. Copy one entry, paste it after a comma, and change the values.

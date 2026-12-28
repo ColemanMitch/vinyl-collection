@@ -1,0 +1,31 @@
+name: Add record
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+
+jobs:
+  add:
+    # Only approved accounts can add records. To approve another account, add
+    # its GitHub username to both lists below.
+    if: >-
+      !github.event.issue.pull_request &&
+      contains(github.event.issue.body, '### Album') &&
+      contains(fromJSON('["ColemanMitch"]'), github.event.issue.user.login) &&
+      contains(fromJSON('["ColemanMitch"]'), github.event.sender.login)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - run: python3 scripts/add_record.py
+        env:
+          GH_TOKEN: ${{ github.token }}

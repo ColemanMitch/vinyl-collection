@@ -1,0 +1,48 @@
+name: Add a record
+description: Add an album to The Record Shelf.
+title: New record
+body:
+  - type: input
+    id: artist
+    attributes:
+      label: Artist
+    validations:
+      required: true
+  - type: input
+    id: album
+    attributes:
+      label: Album
+      description: Type "self titled" if it has the same name as the artist.
+    validations:
+      required: true
+  - type: dropdown
+    id: genre
+    attributes:
+      label: Genre
+      options:
+        - Pick for me
+        - Comedy
+        - Country
+        - Electronic
+        - Folk
+        - Hip-Hop
+        - Holiday
+        - Indie
+        - Jazz
+        - Pop
+        - R&B
+        - Rock
+        - Soundtrack
+      default: 0
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Year
+      description: Optional. Leave empty to use the year from Apple Music.
+  - type: input
+    id: notes
+    attributes:
+      label: Notes
+      description: Optional. This is public on the site.
