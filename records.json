@@ -650,5 +650,14 @@
     "label": "Matador",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/be/ef/aa/beefaad1-64ba-1288-d2ce-95a5964a020b/744861054566.png/600x600bb.jpg",
     "added": "2026-12-25"
+  },
+  {
+    "artist": "Red Hot Chili Peppers",
+    "title": "Stadium Arcadium",
+    "year": 2006,
+    "genre": "Rock",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/5e/49/35/5e493511-d87b-5aa2-b379-30fffbae902b/093624932154.jpg/600x600bb.jpg",
+    "added": "2026-12-28",
+    "issue": 3
   }
 ]
