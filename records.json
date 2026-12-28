@@ -650,5 +650,15 @@
     "label": "Matador",
     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/be/ef/aa/beefaad1-64ba-1288-d2ce-95a5964a020b/744861054566.png/600x600bb.jpg",
     "added": "2026-12-25"
+  },
+  {
+    "artist": "Radiohead",
+    "title": "In Rainbows",
+    "year": 2007,
+    "genre": "Indie",
+    "notes": "Test entry.",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/dd/50/c7/dd50c790-99ac-d3d0-5ab8-e3891fb8fd52/634904032463.png/600x600bb.jpg",
+    "added": "2026-12-28",
+    "issue": 1
   }
 ]
